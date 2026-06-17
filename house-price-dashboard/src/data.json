@@ -1,0 +1,50 @@
+{
+  "basic": {
+    "features": 8,
+    "r2": 0.7336,
+    "mae": 29309,
+    "rmse": 42717,
+    "mape": 17.80,
+    "models": [
+      {"name": "Linear Regression", "r2": 0.7336, "mae": 29309},
+      {"name": "Ridge", "r2": 0.7334, "mae": 29279},
+      {"name": "Lasso", "r2": 0.7329, "mae": 29298}
+    ]
+  },
+  "advanced": {
+    "features": 229,
+    "r2": 0.9154,
+    "mae": 14629,
+    "rmse": 27593,
+    "mape": 8.32,
+    "leaderboard": [
+      {"rank": 1, "name": "Stacking Ensemble", "r2": 0.9154, "rmsle": 0.12694, "mae": 14629},
+      {"rank": 2, "name": "Ridge", "r2": 0.9146, "rmsle": 0.12759, "mae": 15332},
+      {"rank": 3, "name": "ElasticNet", "r2": 0.9139, "rmsle": 0.12806, "mae": 15280},
+      {"rank": 4, "name": "Lasso", "r2": 0.9103, "rmsle": 0.13071, "mae": 15521},
+      {"rank": 5, "name": "XGBoost", "r2": 0.9077, "rmsle": 0.13262, "mae": 15108},
+      {"rank": 6, "name": "Gradient Boosting", "r2": 0.9033, "rmsle": 0.13572, "mae": 15529},
+      {"rank": 7, "name": "LightGBM", "r2": 0.8989, "rmsle": 0.13879, "mae": 15832},
+      {"rank": 8, "name": "Random Forest", "r2": 0.8836, "rmsle": 0.14891, "mae": 17573},
+      {"rank": 9, "name": "Linear Regression", "r2": 0.8416, "rmsle": 0.17373, "mae": 15244}
+    ]
+  },
+  "images": [
+    {"src": "/assets/15_final_dashboard.png", "title": "Final Dashboard"},
+    {"src": "/assets/01_price_distribution.png", "title": "Price Distribution"},
+    {"src": "/assets/02_quality_vs_price.png", "title": "Quality vs Price"},
+    {"src": "/assets/03_top_correlations.png", "title": "Top Correlations"},
+    {"src": "/assets/04_scatter_key_features.png", "title": "Key Features Scatter"},
+    {"src": "/assets/05_missing_values.png", "title": "Missing Values"},
+    {"src": "/assets/06_neighborhood_prices.png", "title": "Neighborhood Prices"},
+    {"src": "/assets/07_model_comparison.png", "title": "Model Comparison"},
+    {"src": "/assets/08_actual_vs_predicted.png", "title": "Actual vs Predicted"},
+    {"src": "/assets/09_residual_analysis.png", "title": "Residual Analysis"},
+    {"src": "/assets/10_feature_importance_random_forest.png", "title": "RF Feature Importance"},
+    {"src": "/assets/10_feature_importance_gradient_boosting.png", "title": "GBM Feature Importance"},
+    {"src": "/assets/11_learning_curve.png", "title": "Learning Curve"},
+    {"src": "/assets/12_error_distribution.png", "title": "Error Distribution"},
+    {"src": "/assets/13_shap_importance.png", "title": "SHAP Importance"},
+    {"src": "/assets/14_cv_leaderboard.png", "title": "CV Leaderboard"}
+  ]
+}
