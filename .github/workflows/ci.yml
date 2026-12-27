@@ -1,0 +1,26 @@
+name: Python & Notebook Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    name: Verify Python Scripts & Notebook JSON
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validate Python syntax
+        run: python3 -m py_compile house_price_advanced_ml.py house_price_linear_regression.py
+
+      - name: Validate Jupyter notebook JSON and README
+        run: python3 -c "import json; from pathlib import Path; json.load(open('house_price_advanced_ml.ipynb', encoding='utf-8')); assert Path('README.md').read_text(encoding='utf-8').strip()"

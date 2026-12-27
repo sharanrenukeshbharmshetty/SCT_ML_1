@@ -42,10 +42,13 @@ This project helped me understand:
 
 ## Project Structure
 
-* Dataset file
-* Jupyter Notebook / Python script
-* README file
-* Supporting project files
+* `house_price_linear_regression.py` — Baseline Linear Regression training and evaluation script
+* `house_price_advanced_ml.py` — Advanced regression modeling script
+* `house_price_advanced_ml.ipynb` — Interactive Jupyter Notebook analysis
+* `house-price-dashboard/` — React + Vite dashboard (`start_dashboard.bat` launcher)
+* `house-prices-advanced-regression-techniques/` — Housing dataset files
+* `ml_output/` & `ml_output_advanced/` — Generated model plots and evaluation outputs
+* `README.md` — Project documentation
 
 ## Conclusion
 
