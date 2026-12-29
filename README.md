@@ -1,5 +1,7 @@
 # House Price Prediction Using Linear Regression
 
+[![Python & Notebook Checks](https://github.com/sharanrenukeshbharmshetty/SCT_ML_1/actions/workflows/ci.yml/badge.svg)](https://github.com/sharanrenukeshbharmshetty/SCT_ML_1/actions/workflows/ci.yml)
+
 ## About the Project
 
 This project was completed as part of my Machine Learning Internship at SkillCraft Technology.
@@ -49,6 +51,22 @@ This project helped me understand:
 * `house-prices-advanced-regression-techniques/` — Housing dataset files
 * `ml_output/` & `ml_output_advanced/` — Generated model plots and evaluation outputs
 * `README.md` — Project documentation
+
+## Running Locally
+
+1. Run either training and evaluation script:
+   ```bash
+   python house_price_linear_regression.py
+   # or the full multi-model pipeline
+   python house_price_advanced_ml.py
+   ```
+2. Launch the visualization dashboard (`http://localhost:5173`):
+   ```bash
+   cd house-price-dashboard
+   npm install
+   npm run dev
+   ```
+   On Windows, you can also run `start_dashboard.bat`.
 
 ## Conclusion
 
