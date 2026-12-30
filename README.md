@@ -68,6 +68,11 @@ This project helped me understand:
    ```
    On Windows, you can also run `start_dashboard.bat`.
 
+## Output Artifacts
+
+* **`ml_output/`** — Baseline Linear Regression outputs (11 diagnostic plots including correlation heatmap, residual analysis, and learning curve, plus `submission_linear_regression.csv`).
+* **`ml_output_advanced/`** — Advanced multi-model outputs (16 plots including SHAP feature importance, CV leaderboard, and final dashboard, plus `submission_stacking_ensemble.csv`).
+
 ## Conclusion
 
 Building this project gave me hands-on experience with machine learning and predictive modeling. It was a great opportunity to apply theoretical concepts to a real-world problem and strengthen my Python and data science skills.
