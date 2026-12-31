@@ -73,6 +73,12 @@ This project helped me understand:
 * **`ml_output/`** — Baseline Linear Regression outputs (11 diagnostic plots including correlation heatmap, residual analysis, and learning curve, plus `submission_linear_regression.csv`).
 * **`ml_output_advanced/`** — Advanced multi-model outputs (16 plots including SHAP feature importance, CV leaderboard, and final dashboard, plus `submission_stacking_ensemble.csv`).
 
+## Advanced Pipeline Summary (`house_price_advanced_ml.py`)
+
+* Loads the full housing dataset (81 features, 1,460 rows) with imputation, encoding, scaling, and log-transform preprocessing.
+* Engineers 20+ features and evaluates 8 models: Linear Regression, Ridge, Lasso, ElasticNet, Random Forest, Gradient Boosting, XGBoost, and LightGBM.
+* Applies `RandomizedSearchCV` hyperparameter tuning, a Stacking Ensemble, and SHAP interpretability plots.
+
 ## Conclusion
 
 Building this project gave me hands-on experience with machine learning and predictive modeling. It was a great opportunity to apply theoretical concepts to a real-world problem and strengthen my Python and data science skills.
