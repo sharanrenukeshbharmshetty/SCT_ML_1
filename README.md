@@ -79,6 +79,15 @@ This project helped me understand:
 * Engineers 20+ features and evaluates 8 models: Linear Regression, Ridge, Lasso, ElasticNet, Random Forest, Gradient Boosting, XGBoost, and LightGBM.
 * Applies `RandomizedSearchCV` hyperparameter tuning, a Stacking Ensemble, and SHAP interpretability plots.
 
+## Baseline Features (`house_price_linear_regression.py`)
+
+* `GrLivArea` — Above-grade living area (sq ft)
+* `TotalBsmtSF` — Total basement area (sq ft)
+* `1stFlrSF` — First floor area (sq ft)
+* `BedroomAbvGr` — Bedrooms above grade
+* `FullBath` / `HalfBath` / `BsmtFullBath` — Full, half, and basement full bathrooms
+* `TotRmsAbvGrd` — Total rooms above grade
+
 ## Conclusion
 
 Building this project gave me hands-on experience with machine learning and predictive modeling. It was a great opportunity to apply theoretical concepts to a real-world problem and strengthen my Python and data science skills.
